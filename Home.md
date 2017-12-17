@@ -133,3 +133,13 @@ hubtel_pay.Onlinecheckout(checkoutdata).then(value=>{
 })
 
 ```
+
+# Check Status of Online Transaction
+
+```
+hubtel_pay.Checkstatus('online-checkout-token').then(value=>{
+  console.log(value)
+})
+```
+
+
