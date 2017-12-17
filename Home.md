@@ -142,4 +142,5 @@ hubtel_pay.Checkstatus('online-checkout-token').then(value=>{
 })
 ```
 
+see our demo folder [example](https://github.com/banphlet/HubtelMobilePayment/tree/master/example)
 
