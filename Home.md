@@ -75,10 +75,6 @@ hubtel_pay.RefundMoney(refundmoneydata).then(value=>{
 # Online Mobile Checkout
   After initialization.
 ```
-hubtel_pay.RefundMoney(refundmoneydata).then(value=>{
-  console.log(value)
-})
-
 var checkoutdata = {
   "invoice": {
     "items":{
