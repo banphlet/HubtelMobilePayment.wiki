@@ -138,5 +138,8 @@ hubtel_pay.Checkstatus('online-checkout-token').then(value=>{
 })
 ```
 
+ # Error Handling
+ Library uses [request](https://github.com/request/request) for http requests and [request promise](https://github.com/request/request-promise) for promisyfing responses and errors. Catch all errors like catching promise errors. Hubtel errors exist in ```err.message```.  
+
 see our demo folder [example](https://github.com/banphlet/HubtelMobilePayment/tree/master/example)
 
