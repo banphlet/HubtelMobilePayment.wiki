@@ -32,7 +32,7 @@ var receivedata = {
  ```
   # Send Mobile Money
    After initialization.
-   Check Hubtel Docs For Meaning To Error Codes [Error Codes](https://developers.hubtel.com/documentations/merchant-account-api#error)
+   Check Hubtel Docs For Meaning To Error Codes [Error Codes](https://developers.hubtel.com/v1.0/reference#response-codes)
    ```
  var sendmoneydata = {
   "RecipientName": "Recipient Name",
