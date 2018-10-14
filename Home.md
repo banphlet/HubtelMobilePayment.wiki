@@ -4,7 +4,7 @@ npm i --save hubtelmobilepayment
 ```
 # API configuration
   See Hubtel Documentation for data format. [Hubtel Docs](https://developers.hubtel.com/documentations/merchant-account-api) 
-Setup Api Keys gotten from hubtel Account.[Hubtel Docs](https://developers.hubtel.com/documentations/merchant-account-api)
+Setup Api Keys gotten from hubtel Account.[Hubtel Docs](https://developers.hubtel.com/docs/getting-started-with-payments)
 ```sh
   var hubtelpayment = require('hubtelmobilepayment');
   var hubtel_pay = new hubtelpayment({
