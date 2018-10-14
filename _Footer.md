@@ -1,1 +1,1 @@
-An unofficial library for Hubtel Money services.
+An unofficial library for Hubtel Payment services.
